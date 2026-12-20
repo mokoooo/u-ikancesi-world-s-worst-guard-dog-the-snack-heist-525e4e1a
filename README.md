@@ -1,9 +1,10 @@
 # World's Worst Guard Dog: The Snack Heist
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--ikancesi--world--s--worst--guard--dog--the--snack--heist--525e4e1a-blue)](https://make.fun/competitions/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a)
-[![Owner](https://img.shields.io/badge/owner-mokoooo-lightgrey)](https://github.com/mokoooo)
-[![Repo](https://img.shields.io/badge/repo-u--ikancesi--world--s--worst--guard--dog--the--snack--heist--525e4e1a-lightgrey)](https://github.com/mokoooo/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a](https://make.fun/badge/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a.svg)](https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a)
+[![rank](https://make.fun/badge/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a/mokoooo/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a/rank.svg)](https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a)
+[![reward](https://make.fun/badge/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a/mokoooo/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a/reward.svg)](https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a)
+
+Bounty: https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a
 
 A wordless 1024×1024 illustration generated entirely with the Python
 standard library. An overly friendly, dopey-proud guard dog — cap on, tail
